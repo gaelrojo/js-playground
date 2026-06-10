@@ -1,0 +1,31 @@
+.panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) var(--radius-lg);
+  overflow: hidden;
+}
+
+.panelHeader {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fn {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--accent);
+  background: var(--accent-dim);
+  border: 1px solid #2d2860;
+  border-radius: var(--radius-sm);
+  padding: 3px 10px;
+  display: inline-block;
+}
+
+.description {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}

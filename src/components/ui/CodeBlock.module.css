@@ -1,0 +1,17 @@
+.wrapper {
+  background: var(--bg-input);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.pre {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0;
+}

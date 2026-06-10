@@ -1,0 +1,53 @@
+/* ─── Reset & tokens ─────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-base:      #0d1117;
+  --bg-surface:   #161b22;
+  --bg-elevated:  #1c2128;
+  --bg-input:     #0d1117;
+
+  --border:       #30363d;
+  --border-light: #21262d;
+
+  --text-primary:   #e6edf3;
+  --text-secondary: #8b949e;
+  --text-muted:     #484f58;
+
+  --accent:       #7c6af7;
+  --accent-dim:   #1a1730;
+
+  --green:        #3fb950;
+  --green-dim:    #0d2116;
+  --red:          #f85149;
+  --red-dim:      #270d0d;
+
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  14px;
+
+  --mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+
+html { font-size: 16px; }
+
+body {
+  font-family: var(--sans);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Syntax highlight tokens ──────────────────────────────── */
+.token-kw   { color: #ff7b72; }
+.token-fn   { color: #d2a8ff; }
+.token-cm   { color: var(--text-muted); font-style: italic; }
+.token-num  { color: #79c0ff; }
+.token-str  { color: #a5d6ff; }
+.token-op   { color: #ffa657; }
